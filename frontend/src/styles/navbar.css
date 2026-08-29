@@ -1,0 +1,268 @@
+/* =========================================================
+   SALARY AI — NAVBAR
+   LIGHT THEME ONLY
+   ========================================================= */
+
+.navbar {
+  height: 76px;
+
+  padding: 0 6%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 24px;
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  background: rgba(255, 255, 255, 0.94);
+
+  border-bottom: 1px solid rgba(229, 231, 235, 0.95);
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  transition:
+    background 220ms ease,
+    border-color 220ms ease,
+    box-shadow 220ms ease;
+}
+
+
+/* =========================================================
+   BRAND
+   ========================================================= */
+
+.brand {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  white-space: nowrap;
+
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.brand-icon {
+  width: 44px;
+  height: 44px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+  background: var(--red);
+  color: white;
+
+  box-shadow:
+    0 10px 25px rgba(225, 29, 46, 0.22);
+
+  transition:
+    transform 220ms ease,
+    box-shadow 220ms ease;
+}
+
+.brand:hover .brand-icon {
+  transform: rotate(-4deg) scale(1.04);
+
+  box-shadow:
+    0 14px 30px rgba(225, 29, 46, 0.3);
+}
+
+.brand span {
+  color: var(--light-text);
+}
+
+.brand span span {
+  color: var(--red);
+}
+
+
+/* =========================================================
+   NAV LINKS
+   ========================================================= */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+
+  gap: 4px;
+}
+
+.nav-link {
+  position: relative;
+
+  padding: 11px 15px;
+
+  border-radius: 10px;
+
+  color: #475569;
+
+  font-size: 14px;
+  font-weight: 650;
+
+  transition:
+    color 200ms ease,
+    background 200ms ease,
+    transform 200ms ease;
+}
+
+.nav-link:hover {
+  color: var(--red);
+
+  background: #fff5f5;
+
+  transform: translateY(-1px);
+}
+
+.nav-link.active {
+  color: var(--red);
+
+  background: #fef2f2;
+}
+
+.nav-link.active::after {
+  content: "";
+
+  position: absolute;
+
+  left: 50%;
+  bottom: -1px;
+
+  width: 18px;
+  height: 2px;
+
+  border-radius: 999px;
+
+  background: var(--red);
+
+  transform: translateX(-50%);
+}
+
+
+/* =========================================================
+   NAV ACTIONS
+   ========================================================= */
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+}
+
+
+/* =========================================================
+   GITHUB BUTTON
+   ========================================================= */
+
+.nav-github {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 5px;
+
+  padding: 9px 13px;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 9px;
+
+  background: #ffffff;
+
+  color: #334155;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  transition:
+    color 200ms ease,
+    border-color 200ms ease,
+    background 200ms ease,
+    transform 200ms ease;
+}
+
+.nav-github:hover {
+  color: var(--red);
+
+  border-color: #fecaca;
+
+  background: #fffafa;
+
+  transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   ACCESSIBILITY
+   ========================================================= */
+
+.nav-link:focus-visible,
+.nav-github:focus-visible {
+  outline: 3px solid rgba(220, 38, 38, 0.2);
+
+  outline-offset: 2px;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 720px) {
+
+  .navbar {
+    height: auto;
+
+    min-height: 72px;
+
+    flex-wrap: wrap;
+
+    padding: 14px 5%;
+  }
+
+  .navbar-actions {
+    margin-left: auto;
+  }
+
+  .nav-links {
+    order: 3;
+
+    width: 100%;
+
+    overflow-x: auto;
+
+    justify-content: flex-start;
+
+    padding-bottom: 3px;
+  }
+
+  .nav-links::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+
+@media (max-width: 520px) {
+
+  .brand {
+    font-size: 20px;
+  }
+
+  .brand-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .nav-github {
+    display: none;
+  }
+}

@@ -1,0 +1,474 @@
+/* =========================================================
+   SALARY AI — GLOBAL DESIGN TOKENS
+   LIGHT THEME ONLY
+========================================================= */
+
+:root {
+
+  /* =======================================================
+     BRAND
+  ======================================================= */
+
+  --red: #e11d2e;
+  --red-hover: #c91829;
+  --red-dark: #991b1b;
+
+  --red-soft: #fff1f2;
+  --red-soft-strong: #ffe4e6;
+  --red-border: #fecdd3;
+
+
+  /* =======================================================
+     BACKGROUND
+  ======================================================= */
+
+  --light-bg: #f7f8fa;
+  --light-bg-soft: #fafbfc;
+
+  --light-surface: #ffffff;
+  --light-surface-2: #f8fafc;
+
+
+  /* =======================================================
+     TEXT
+  ======================================================= */
+
+  --light-text: #111318;
+  --light-text-2: #475569;
+  --light-text-3: #64748b;
+  --light-text-4: #94a3b8;
+
+
+  /* =======================================================
+     BORDERS
+  ======================================================= */
+
+  --light-border: #e5e7eb;
+  --light-border-soft: #eef0f3;
+
+
+  /* =======================================================
+     RADIUS
+  ======================================================= */
+
+  --radius-xs: 8px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-2xl: 30px;
+  --radius-pill: 999px;
+
+
+  /* =======================================================
+     SHADOWS
+  ======================================================= */
+
+  --shadow-xs:
+    0 2px 8px rgba(15, 23, 42, 0.04);
+
+  --shadow-sm:
+    0 6px 18px rgba(15, 23, 42, 0.05);
+
+  --shadow-md:
+    0 14px 34px rgba(15, 23, 42, 0.08);
+
+  --shadow-lg:
+    0 24px 60px rgba(15, 23, 42, 0.11);
+
+  --shadow-red:
+    0 16px 38px rgba(225, 29, 46, 0.16);
+
+
+  /* =======================================================
+     MOTION
+  ======================================================= */
+
+  --ease-fast: 160ms ease;
+  --ease: 220ms ease;
+  --ease-slow: 360ms ease;
+}
+
+
+/* =========================================================
+   GLOBAL LIGHT THEME
+========================================================= */
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+
+  background: var(--light-bg);
+  color: var(--light-text);
+
+  color-scheme: light;
+}
+
+
+/* =========================================================
+   ROOT APP
+========================================================= */
+
+#root {
+  min-height: 100vh;
+  background: var(--light-bg);
+}
+
+.app {
+  min-height: 100vh;
+
+  background: var(--light-bg);
+  color: var(--light-text);
+
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+
+/* =========================================================
+   GLOBAL TYPOGRAPHY
+========================================================= */
+
+.app h1,
+.app h2,
+.app h3,
+.app h4,
+.app h5,
+.app h6 {
+  color: var(--light-text);
+}
+
+.app p {
+  color: var(--light-text-3);
+}
+
+
+/* =========================================================
+   COMMON CONTENT SECTIONS
+========================================================= */
+
+.content-section,
+.about-page,
+.prediction-page,
+.analytics-page,
+.model-insights-page,
+.dashboard-page {
+  background: var(--light-bg);
+  color: var(--light-text);
+}
+
+
+/* =========================================================
+   SECTION HEADINGS
+========================================================= */
+
+.section-heading h1,
+.section-heading h2,
+.section-heading h3 {
+  color: var(--light-text);
+}
+
+.section-heading p {
+  color: var(--light-text-3);
+}
+
+.section-heading > span,
+.section-eyebrow,
+.analytics-eyebrow,
+.dashboard-eyebrow {
+  color: var(--red);
+}
+
+
+/* =========================================================
+   COMMON CARDS
+========================================================= */
+
+.info-card,
+.chart-card,
+.metric-card,
+.stat-card,
+.analytics-card,
+.analytics-kpi-card,
+.about-stat-card,
+.about-overview-card,
+.architecture-card,
+.technology-card,
+.performance-card,
+.pipeline-card,
+.dashboard-card {
+  background: var(--light-surface);
+
+  border-color: var(--light-border);
+
+  color: var(--light-text);
+}
+
+
+/* =========================================================
+   CARD HEADINGS
+========================================================= */
+
+.info-card h1,
+.info-card h2,
+.info-card h3,
+.info-card h4,
+
+.chart-card h1,
+.chart-card h2,
+.chart-card h3,
+.chart-card h4,
+
+.metric-card h1,
+.metric-card h2,
+.metric-card h3,
+
+.stat-card h1,
+.stat-card h2,
+.stat-card h3,
+
+.analytics-card h1,
+.analytics-card h2,
+.analytics-card h3,
+
+.about-stat-card h1,
+.about-stat-card h2,
+.about-stat-card h3,
+
+.about-overview-card h1,
+.about-overview-card h2,
+.about-overview-card h3,
+
+.architecture-card h1,
+.architecture-card h2,
+.architecture-card h3,
+
+.technology-card h1,
+.technology-card h2,
+.technology-card h3,
+
+.performance-card h1,
+.performance-card h2,
+.performance-card h3,
+
+.pipeline-card h1,
+.pipeline-card h2,
+.pipeline-card h3,
+
+.dashboard-card h1,
+.dashboard-card h2,
+.dashboard-card h3 {
+  color: var(--light-text);
+}
+
+
+/* =========================================================
+   CARD PARAGRAPHS
+========================================================= */
+
+.info-card p,
+.chart-card p,
+.metric-card p,
+.stat-card p,
+.analytics-card p,
+.analytics-kpi-card p,
+.about-stat-card p,
+.about-overview-card p,
+.architecture-card p,
+.technology-card p,
+.performance-card p,
+.pipeline-card p,
+.dashboard-card p {
+  color: var(--light-text-3);
+}
+
+
+/* =========================================================
+   MUTED TEXT
+========================================================= */
+
+.text-dark,
+.text-black {
+  color: var(--light-text) !important;
+}
+
+.text-muted {
+  color: var(--light-text-3) !important;
+}
+
+
+/* =========================================================
+   MODEL INSIGHTS
+========================================================= */
+
+.model-insights-page {
+  background: var(--light-bg);
+  color: var(--light-text);
+}
+
+.model-insights-page h1,
+.model-insights-page h2,
+.model-insights-page h3 {
+  color: var(--light-text);
+}
+
+.model-insights-page p {
+  color: var(--light-text-3);
+}
+
+.model-insights-page span {
+  color: var(--light-text-2);
+}
+
+.model-insights-page strong {
+  color: var(--light-text);
+}
+
+
+/* =========================================================
+   ABOUT PAGE
+========================================================= */
+
+.about-page {
+  background: var(--light-bg);
+  color: var(--light-text);
+}
+
+.about-page h1,
+.about-page h2,
+.about-page h3 {
+  color: var(--light-text);
+}
+
+.about-page p {
+  color: var(--light-text-3);
+}
+
+.about-page span {
+  color: var(--light-text-2);
+}
+
+.about-page strong {
+  color: var(--light-text);
+}
+
+
+/* =========================================================
+   RECHARTS — LIGHT THEME
+========================================================= */
+
+.recharts-wrapper {
+  color: var(--light-text-2);
+}
+
+.recharts-text,
+.recharts-cartesian-axis-tick-value,
+.recharts-label {
+  fill: var(--light-text-3) !important;
+}
+
+.recharts-cartesian-axis-line {
+  stroke: var(--light-border) !important;
+}
+
+.recharts-cartesian-grid line {
+  stroke: #e9edf2 !important;
+}
+
+.recharts-default-tooltip {
+  background: #ffffff !important;
+
+  border: 1px solid var(--light-border) !important;
+
+  color: var(--light-text) !important;
+
+  box-shadow: var(--shadow-md);
+}
+
+
+/* =========================================================
+   COMMON INPUTS
+========================================================= */
+
+input,
+select,
+textarea {
+  color: var(--light-text);
+
+  background: var(--light-surface);
+
+  border-color: var(--light-border);
+
+  color-scheme: light;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--light-text-4);
+}
+
+
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+button {
+  font-family: inherit;
+}
+
+
+/* =========================================================
+   SELECTION
+========================================================= */
+
+::selection {
+  background: var(--red-soft-strong);
+  color: var(--red-dark);
+}
+
+
+/* =========================================================
+   SCROLLBAR
+========================================================= */
+
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--light-bg-soft);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+
+/* =========================================================
+   SMOOTH LIGHT-THEME TRANSITIONS
+========================================================= */
+
+.app,
+.app *,
+.navbar,
+.footer,
+.analytics-card,
+.analytics-kpi-card,
+.dashboard-section,
+.metric-card,
+.info-card,
+.chart-card {
+  transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease,
+    box-shadow 0.25s ease;
+}

@@ -1,0 +1,340 @@
+
+/* =========================================================
+   SALARY AI — LIGHT THEME ONLY
+   Ignore OS / Browser dark mode
+========================================================= */
+
+:root {
+  color-scheme: light only;
+}
+
+html {
+  color-scheme: light only;
+  background: #ffffff;
+}
+
+body {
+  background: #ffffff;
+  color: #171a21;
+}
+
+
+
+/* =========================================================
+   SALARY AI — GLOBAL FOUNDATION
+========================================================= */
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+html::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+  min-width: 320px;
+  overflow-x: hidden;
+
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+  background: var(--light-bg);
+  color: var(--light-text);
+
+  line-height: 1.5;
+  scrollbar-width: none;
+}
+
+body::-webkit-scrollbar {
+  display: none;
+}
+
+body,
+button,
+input,
+select,
+textarea {
+  font-synthesis: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+::selection {
+  background: var(--red);
+  color: #fff;
+}
+
+/* =========================================================
+   APP
+========================================================= */
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+
+  background: var(--light-bg);
+  color: var(--light-text);
+
+  transition:
+    background 220ms ease,
+    color 220ms ease;
+}
+
+/* =========================================================
+   COMMON CONTENT
+========================================================= */
+
+.content-section {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 80px 0;
+}
+
+.section-heading {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.section-heading > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  color: var(--red);
+
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+
+  text-transform: uppercase;
+}
+
+.section-heading h1,
+.section-heading h2 {
+  margin: 14px 0 12px;
+
+  color: var(--light-text);
+
+  line-height: 1.15;
+  letter-spacing: -1px;
+}
+
+.section-heading h1 {
+  font-size: 44px;
+}
+
+.section-heading h2 {
+  font-size: clamp(32px, 3.5vw, 42px);
+}
+
+.section-heading p {
+  max-width: 650px;
+  margin: 0 auto;
+
+  color: var(--light-text-2);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* =========================================================
+   COMMON CARDS
+========================================================= */
+
+.info-card,
+.chart-card,
+.metric-card,
+.stat-card {
+  background: var(--light-surface);
+
+  border: 1px solid var(--light-border);
+  border-radius: var(--radius-lg);
+
+  box-shadow: var(--shadow-sm);
+
+  transition:
+    transform 220ms ease,
+    background 220ms ease,
+    border-color 220ms ease,
+    box-shadow 220ms ease;
+}
+
+.info-card:hover,
+.chart-card:hover,
+.metric-card:hover,
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+/* =========================================================
+   COMMON BUTTON
+========================================================= */
+
+.primary-btn {
+  padding: 14px 24px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: var(--red);
+  color: #fff;
+
+  font-weight: 700;
+
+  transition:
+    background 220ms ease,
+    transform 220ms ease,
+    box-shadow 220ms ease;
+}
+
+.primary-btn:hover {
+  background: var(--red-hover);
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 12px 24px rgba(225, 29, 46, 0.18);
+}
+
+.primary-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.primary-btn.full {
+  width: 100%;
+  margin-top: 28px;
+}
+
+/* =========================================================
+   LOADING
+========================================================= */
+
+.loading {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.spinner {
+  width: 17px;
+  height: 17px;
+
+  display: inline-block;
+
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-top-color: #fff;
+
+  border-radius: 50%;
+
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================================================
+   GLOBAL ANIMATIONS
+========================================================= */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.7;
+    transform: scale(0.92);
+  }
+}
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
